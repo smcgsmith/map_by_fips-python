@@ -1,8 +1,8 @@
 # map_by_fips_py
 
-A Python-focused starter package for county-level univariate and bivariate choropleth maps.
+A Python version of map_by_fips.
 
-## Install (editable)
+## Install
 
 ```sh
 pip install -e .
