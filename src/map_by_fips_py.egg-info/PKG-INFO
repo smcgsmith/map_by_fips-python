@@ -1,4 +1,4 @@
-Metadata-Version: 2.1
+Metadata-Version: 2.4
 Name: map-by-fips-py
 Version: 0.1.0
 Summary: County-level univariate and bivariate choropleth mapping helpers in Python.
@@ -10,12 +10,18 @@ Classifier: License :: OSI Approved :: MIT License
 Classifier: Topic :: Scientific/Engineering :: GIS
 Requires-Python: >=3.10
 Description-Content-Type: text/markdown
+Requires-Dist: geopandas>=0.14.0
+Requires-Dist: mapclassify>=2.6.0
+Requires-Dist: matplotlib>=3.7.0
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: numba>=0.63.1
 
 # map_by_fips_py
 
-A Python-focused starter package for county-level univariate and bivariate choropleth maps.
+A Python version of map_by_fips.
 
-## Install (editable)
+## Install
 
 ```sh
 pip install -e .
@@ -26,7 +32,7 @@ pip install -e .
 ```python
 import geopandas as gpd
 import pandas as pd
-from map_by_fips-python import map_by_fips, map_by_fips_bivariate
+from src.plot import map_by_fips, map_by_fips_bivariate
 
 counties = gpd.read_file(
     "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_20m.zip"
