@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+src/map_by_fips_py.egg-info/PKG-INFO
+src/map_by_fips_py.egg-info/SOURCES.txt
+src/map_by_fips_py.egg-info/dependency_links.txt
+src/map_by_fips_py.egg-info/requires.txt
+src/map_by_fips_py.egg-info/top_level.txt
