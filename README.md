@@ -8,7 +8,7 @@ A Python version of map_by_fips.
 pip install -e .
 ```
 
-## Quick example
+## Example usage
 
 ```python
 import geopandas as gpd
@@ -19,6 +19,7 @@ counties = gpd.read_file(
     "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_20m.zip"
 )
 
+# simulate data
 values = pd.DataFrame({
     "GEOID": counties["GEOID"],
     "value": range(len(counties)),
